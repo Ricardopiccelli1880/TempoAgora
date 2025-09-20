@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TempoAgora.MainPage"
+             Title="Tempo Agora">
+
+    <VerticalStackLayout 
+        Padding="30,10"
+        Spacing="15"
+        VerticalOptions="Center">
+
+        <Label 
+            Text="Consulte o Clima da sua Cidade"
+            FontSize="24"
+            FontAttributes="Bold"
+            HorizontalOptions="Center" />
+
+        <Entry 
+            x:Name="cityEntry"
+            Placeholder="Digite o nome da cidade"
+            HorizontalOptions="Fill" />
+
+        <Button 
+            Text="Buscar Clima"
+            Clicked="Button_Clicked"
+            HorizontalOptions="Fill" />
+
+        <ActivityIndicator 
+            x:Name="activityIndicator" 
+            IsRunning="False" 
+            Color="DarkBlue"
+            HorizontalOptions="Center" />
+
+        <Frame Padding="20" CornerRadius="10" BorderColor="LightGray" HasShadow="True">
+            <VerticalStackLayout Spacing="10">
+                <Label 
+                    x:Name="temperatura"
+                    Text="-- °C"
+                    FontSize="36"
+                    FontAttributes="Bold"
+                    HorizontalOptions="Center" />
+
+                <Label 
+                    x:Name="ceu"
+                    Text="Céu"
+                    FontSize="20"
+                    HorizontalOptions="Center" />
+
+                <Label 
+                    x:Name="descricao"
+                    Text="Descrição: --"
+                    FontSize="16"
+                    HorizontalOptions="Center" />
+
+                <Label 
+                    x:Name="velocidadeVento"
+                    Text="Vento: -- km/h"
+                    FontSize="16"
+                    HorizontalOptions="Center" />
+
+                <Label 
+                    x:Name="visibilidade"
+                    Text="Visibilidade: -- km"
+                    FontSize="16"
+                    HorizontalOptions="Center" />
+
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+
+</ContentPage>
